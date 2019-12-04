@@ -26,15 +26,6 @@
   - Cache/Database services
 * Controller onboarded to K8S
 * Controller onboarded to Istio/Envoy
-* Integration and Deployment
-  - Refactor deployment pipeline + ACA on physical host
-  - Update deployment
-  - Controller grey release
-  - Integration with Alkaid
-* Compatibility
-  - OVS support 
-  - CNI plugin for Alcor
-  - OpenStack plugin
 * Architecture design
   - Key innovation on host agent (compared to Neutron L2/L3 Agents)
   - Multipass control logic
@@ -53,3 +44,12 @@
   - Dual stack for IPv4/v6
 * Monitoring
   - NetData + Prometheus + Grafana
+* Integration and Deployment
+  - Refactor deployment pipeline + ACA on physical host
+  - Update deployment
+  - Controller grey release
+  - Integration with Alkaid
+* Compatibility
+  - OVS support 
+  - CNI plugin for Alcor
+  - OpenStack plugin
