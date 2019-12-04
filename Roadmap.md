@@ -14,7 +14,7 @@
   - Finalize communication protocol with Alkaid
   - API Design
 * Compatibility
-  - CNI plugin for Alcor
+  - Alcor integrated with K8S
 * Monitoring
   - Show NetData health data of agents and controllers
 
@@ -30,6 +30,7 @@
   - Refactor deployment pipeline + ACA on physical host
   - Update deployment
   - Controller grey release
+  - Integration with Alkaid
 * Compatibility
   - OVS support 
   - CNI plugin for Alcor
