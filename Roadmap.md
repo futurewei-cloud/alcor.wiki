@@ -13,8 +13,6 @@
   - Control agent subsystem (add architectural diagram)
   - Finalize communication protocol with Alkaid
   - API Design
-* Feature design
-  - Resource tagging framework
 * Compatibility
   - CNI plugin for Alcor
 * Monitoring
@@ -48,6 +46,7 @@
   - Routing table
   - QoS
   - Load balancer
+  - Resource tagging framework
   - IP Tagging
   - Service Tagging
   - Dual stack for IPv4/v6
