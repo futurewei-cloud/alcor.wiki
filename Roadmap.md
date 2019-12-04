@@ -1,4 +1,4 @@
-## Open Source Plan
+## Mizar-MP Open Source Plan
 
 * E2E deployment pipeline
    - Deployment scripts (ACA/Mizar + kafka + mini controller)
@@ -16,7 +16,7 @@
 * Feature design
   - Resource tagging framework
 
-## Post Open-Source Plan
+## Alcor Open Source Plan
 
 * Controller services break-down
   - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
