@@ -15,6 +15,10 @@
   - API Design
 * Feature design
   - Resource tagging framework
+* Compatibility
+  - CNI plugin for Alcor
+* Monitoring
+  - Show NetData health data of agents and controllers
 
 ## Alcor Open Source Plan
 
