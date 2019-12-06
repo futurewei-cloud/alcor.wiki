@@ -22,7 +22,7 @@
 
 * Controller services break-down
   - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
-  - Infrastructure services (node manager, gs programming manager etc.)
+  - Infrastructure services (node manager, switch/router manager, gs programming manager etc.)
   - Cache/Database services
 * Controller onboarded to K8S
 * Controller onboarded to Istio/Envoy
