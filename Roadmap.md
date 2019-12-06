@@ -1,4 +1,4 @@
-## Mizar-MP Open Source Plan
+## Mizar-MP Open Source Plan (target: Jan. 15, 2020)
 
 * E2E deployment pipeline
    - Deployment scripts (ACA/Mizar + kafka + mini controller)
@@ -18,7 +18,7 @@
 * Monitoring
   - Show NetData health data of agents and controllers
 
-## Alcor Open Source Plan
+## Alcor Open Source Plan (post Jan. 15, 2020)
 
 * Controller services break-down
   - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
