@@ -15,10 +15,10 @@
   - API Design
 * Compatibility
   - Alcor integrated with K8S
-  -- Support optional namespace for port creation (API, controller, message format, ACA)
-  -- Assign host for port creation
-  -- Deletion of ports on ACA
-  -- Dynamic ip allocation 
+     -- Support optional namespace for port creation (API, controller, message format, ACA)
+     -- Assign host for port creation
+     -- Deletion of ports on ACA
+     -- Dynamic ip allocation 
 * Monitoring
   - Show NetData health data of agents and controllers
 
