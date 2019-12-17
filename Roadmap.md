@@ -4,23 +4,24 @@
    - Deployment scripts (ACA/Mizar + kafka + mini controller)
    - Detailed instructions
 - Code prepared for open source
-  - Code clean up 
+  - Code clean up
   - License statements
   - Code coverage
+- Compatibility
+  - Alcor integrated with K8S
+     - Support optional namespace for port-host binding (API, controller, message format, ACA)
+     - Network stack setup in AWS VMs and integration testing with K8s
+     - Controller onboarded to K8S
+     - Deletion of ports on ACA
+     - Dynamic ip allocation 
+- Monitoring
+  - Show NetData health data of agents and controllers
 - Architecture design
   - Key system flows
   - Controller subsystem
   - Control agent subsystem (add architectural diagram)
   - Finalize communication protocol with Alkaid
   - API Design
-- Compatibility
-  - Alcor integrated with K8S
-     - Support optional namespace for port creation (API, controller, message format, ACA)
-     - Assign host for port creation
-     - Deletion of ports on ACA
-     - Dynamic ip allocation 
-- Monitoring
-  - Show NetData health data of agents and controllers
 
 ## Alcor Open Source Plan (post Jan. 15, 2020)
 
@@ -28,7 +29,6 @@
   - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
   - Infrastructure services (node manager, switch/router manager, gs programming manager etc.)
   - Cache/Database services
-* Controller onboarded to K8S
 * Controller onboarded to Istio/Envoy
 * Architecture design
   - Key innovation on host agent (compared to Neutron L2/L3 Agents)
