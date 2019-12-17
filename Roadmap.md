@@ -9,7 +9,7 @@
   - Code coverage
 - Compatibility
   - Alcor integrated with K8S
-     - Support optional namespace for port-host binding (API, controller, message format, ACA)
+     - Support namespace parameter for port-host binding (API, controller, message format, ACA)
      - Network stack setup in AWS VMs and integration testing with K8s
      - Controller onboarded to K8S
      - Deletion of ports on ACA
