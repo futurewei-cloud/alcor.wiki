@@ -13,7 +13,7 @@
      - Network stack setup in AWS VMs and integration testing with K8s
      - Controller onboarded to K8S
      - Deletion of ports on ACA
-     - Dynamic ip allocation 
+     - Dynamic ip allocation through ip allocator
 - Monitoring
   - Show NetData health data of agents and controllers
 - Architecture design
