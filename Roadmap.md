@@ -1,25 +1,25 @@
 ## Mizar-MP Open Source Plan (target: Jan. 15, 2020)
 
-* E2E deployment pipeline
+- E2E deployment pipeline
    - Deployment scripts (ACA/Mizar + kafka + mini controller)
    - Detailed instructions
-* Code prepared for open source
+- Code prepared for open source
   - Code clean up 
   - License statements
   - Code coverage
-* Architecture design
+- Architecture design
   - Key system flows
   - Controller subsystem
   - Control agent subsystem (add architectural diagram)
   - Finalize communication protocol with Alkaid
   - API Design
-* Compatibility
+- Compatibility
   - Alcor integrated with K8S
-     -- Support optional namespace for port creation (API, controller, message format, ACA)
-     -- Assign host for port creation
-     -- Deletion of ports on ACA
-     -- Dynamic ip allocation 
-* Monitoring
+     - Support optional namespace for port creation (API, controller, message format, ACA)
+     - Assign host for port creation
+     - Deletion of ports on ACA
+     - Dynamic ip allocation 
+- Monitoring
   - Show NetData health data of agents and controllers
 
 ## Alcor Open Source Plan (post Jan. 15, 2020)
