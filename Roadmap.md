@@ -61,7 +61,9 @@
 * Logging
   - Controller logging framework
   - Controller logging improvement for K8s
-* House cleaning for open source
+* CI/CD
+  - CI workflow for controller
+  - CI workflow for agent
   - Code coverage
 
 ## Open-Source Plan for v0.5 Release
@@ -85,6 +87,8 @@
   - OVS support 
 * Monitoring
   - NetData + Prometheus + Grafana
+* CI/CD
+  - CI workflow for e2e integration
 
 ## Alcor Open-Source Plan for v1.0
 > **Tentative date: 12/30/2020**
