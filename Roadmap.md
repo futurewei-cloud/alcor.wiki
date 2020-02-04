@@ -46,7 +46,7 @@
 * Controller services break-down (Phase I)
   - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
   - Cache/Database services
-* Controller onboarded to Istio/Envoy
+* Controller onboarded to Istio/Envoy (Phase I)
 * Feature design & development
   - Deletion of VPC/Subnet/Endpoints
   - Dynamic ip/mac allocation
@@ -74,6 +74,7 @@
   - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
   - Infrastructure services (node manager, switch/router manager, gs programming manager etc.)
   - Cache/Database services
+* Controller onboarded to Istio/Envoy (Phase II)
 * Feature design & development
   - Security group
   - ACL
@@ -95,6 +96,7 @@
   - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
   - Infrastructure services (node manager, switch/router manager, gs programming manager etc.)
   - Cache/Database services
+* Basic network functions placement and auto-scaling
 * Feature design & development
   - Routing table
   - QoS
