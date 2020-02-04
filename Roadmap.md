@@ -42,6 +42,7 @@
 
 > **Release link: TBD**
 
+* In-K8s vs On-K8s research
 * Controller services break-down (Phase I)
   - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
   - Cache/Database services
