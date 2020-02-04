@@ -60,6 +60,7 @@
   - Finalize communication protocol with Alkaid
 * Logging
   - Controller logging framework
+  - Controller logging improvement for K8s
 * House cleaning for open source
   - Code coverage
 
