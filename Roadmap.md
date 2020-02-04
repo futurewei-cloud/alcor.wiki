@@ -38,7 +38,7 @@
 ## Open-Source Plan for v0.3 Release
 > **Tentative date: 03/30/2020**
 
-> **Release: v0.3**
+> **Release: Alcor v0.3**
 
 > **Release link: TBD**
 
@@ -65,7 +65,7 @@
 ## Open-Source Plan for v0.5 Release
 > **Tentative date: 06/30/2020**
 
-> **Release: v0.5**
+> **Release: Alcor v0.5**
 
 > **Release link: TBD**
 
@@ -86,7 +86,7 @@
 ## Alcor Open-Source Plan for v1.0
 > **Tentative date: 12/30/2020**
 
-> **Release: v1.0**
+> **Release: Alcor v1.0**
 
 > **Release link: TBD**
 
