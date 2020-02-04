@@ -1,59 +1,109 @@
-## Mizar-MP Open Source Plan (target: Jan. 15, 2020)
+## Mizar-MP Open Source Plan
+> **Target date: 01/31/2020**
 
-- E2E deployment pipeline
+> **Release: Alcor v0.1** 
+
+> **Release link: https://github.com/futurewei-cloud/mizar-mp**
+
+### List of Released Components: 
+1. Controller v0.1 Apha Release
+2. Control Agent v0.1 Apha Release
+3. Kubernetes Plugin for Mizar-MP v0.3.1 Release
+
+### Features and Detailed Items:
+* MVP VPC features to manage Mizar data plane
+* Controller Batch API for throughput optimization
+* Novel goal state data model for controller-agent communication
+* Preliminary implmentation of Fast Path
+* Onebox development setup for control plane E2E
    - Deployment scripts (ACA/Mizar + kafka + mini controller)
    - Detailed instructions
-- Code prepared for open source
+* Integration with Kubernetes for container network provisioning
+   - Support namespace parameter for port-host binding (API, controller, message format, ACA)
+   - Network stack setup in AWS VMs and integration testing with K8s
+   - Controller onboarded to K8S
+   - Control Agent deployed as DaemonSet
+   - Mizar Daemon deployed as DaemonSet
+   - CNI plugin deplayed as DaemonSet
+* Monitoring
+  - Show NetData health data (of agents and controllers)
+* Architecture design
+  - Data store and cache subsystem design
+  - Control agent subsystem
+  - Fast Path
+* House cleaning for open source
   - Code clean up
   - License statements
-  - Code coverage
-- Compatibility
-  - Alcor integrated with K8S
-     - Support namespace parameter for port-host binding (API, controller, message format, ACA)
-     - Network stack setup in AWS VMs and integration testing with K8s
-     - Controller onboarded to K8S
-     - Deletion of ports on ACA
-     - Dynamic ip allocation through ip allocator
-- Monitoring
-  - Show NetData health data of agents and controllers
-- Architecture design
-  - Key system flows
+
+## Open-Source Plan for v0.3 Release
+> **Tentative date: 03/30/2020**
+
+> **Release: v0.3**
+
+> **Release link: TBD**
+
+* Controller services break-down (Phase I)
+  - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
+  - Cache/Database services
+* Controller onboarded to Istio/Envoy
+* Feature design & development
+  - Deletion of VPC/Subnet/Endpoints
+  - Dynamic ip/mac allocation
+* Architecture design
+  - Key innovation on host agent (compared to Neutron L2/L3 Agents)
   - Controller subsystem
-  - Control agent subsystem (add architectural diagram)
+  - Multipass control logic
+  - Key system flows
+  - Rescue path (more details)
+  - Network monitoring (Prometheus + Grafana)
   - Finalize communication protocol with Alkaid
-  - API Design
+* Logging
+  - Controller logging framework
+* House cleaning for open source
+  - Code coverage
 
-## Alcor Open Source Plan (post Jan. 15, 2020)
+## Open-Source Plan for v0.5 Release
+> **Tentative date: 06/30/2020**
 
-* Controller services break-down
+> **Release: v0.5**
+
+> **Release link: TBD**
+
+* Controller services break-down (Phase II)
   - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
   - Infrastructure services (node manager, switch/router manager, gs programming manager etc.)
   - Cache/Database services
-* Controller onboarded to Istio/Envoy
-* Architecture design
-  - Key innovation on host agent (compared to Neutron L2/L3 Agents)
-  - Multipass control logic
-  - Rescue path (more details)
-  - Network monitoring (Prometheus + Grafana)
 * Feature design & development
-  - Deletion of VPC/Subnet/Endpoints
   - Security group
   - ACL
+  - Resource tagging framework
+  - IP Tagging
+* Compatibility
+  - OVS support 
+* Monitoring
+  - NetData + Prometheus + Grafana
+
+## Alcor Open-Source Plan for v1.0
+> **Tentative date: 12/30/2020**
+
+> **Release: v1.0**
+
+> **Release link: TBD**
+
+* Controller services break-down (Phase III)
+  - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
+  - Infrastructure services (node manager, switch/router manager, gs programming manager etc.)
+  - Cache/Database services
+* Feature design & development
   - Routing table
   - QoS
   - Load balancer
-  - Resource tagging framework
-  - IP Tagging
   - Service Tagging
   - Dual stack for IPv4/v6
-* Monitoring
-  - NetData + Prometheus + Grafana
 * Integration and Deployment
   - Refactor deployment pipeline + ACA on physical host
   - Update deployment
   - Controller grey release
   - Integration with Alkaid
 * Compatibility
-  - OVS support 
-  - CNI plugin for Alcor
   - OpenStack plugin
