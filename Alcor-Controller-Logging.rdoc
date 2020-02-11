@@ -1,10 +1,10 @@
 = Alcor Controller Logging
 
 == 1. Config logging
-To configure logging system, modify the following property files:
+To configure a logging system, modify the following property files:
 * src/resource/ application-k8s-template.properties  //Kubernetes & cluster setup
 * src/resource/application-onebox.properties             //Local setup
-* Configuration items
+* Configuration properties
   * Logging level – start log level,  lower level of logs than this logging level are filtered.
   * Logging level of web 
   * logging.type – console or file logging
@@ -19,10 +19,10 @@ To configure logging system, modify the following property files:
 === (1) Import log packages
     import com.futurewei.alcor.controller.logging.Logger;
     import com.futurewei.alcor.controller.logging.LoggerFactory;
-=== (2) Get logger using logger factory.
+=== (2) Get a logger using a logger factory.
     Logger logger = LoggerFactory.getLogger();
 === (3) Call logger.log() wherever logging is needed.
-* Function format
+* Function formats
     log(Level level, String msg)
     log(Level level, String msg, Object s)
     log(Level level, String msg, Throwable e)
@@ -39,11 +39,11 @@ To configure logging system, modify the following property files:
 === (4) To see logs using docker, 
     sudo docker logs  alcor-controller
 
-=== (5) To see alcor controller logs of kubernetes node, 
+=== (5) To see alcor controller logs of kubernetes nodes, 
 
-* Get alcor controller pod name.
+* Get an alcor controller pod name.
      Kubectl get pods
-* run command
+* run commands
      kubectl exec my-pod -c my-container -- ls /var/log
 * e.g.)   
      kubectl exec alcor-5c9746c7b9-fmg2s  --  ls  /var/log
