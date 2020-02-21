@@ -8,7 +8,7 @@ To configure a logging system, modify the following property files:
   * Logging level – start log level,  lower level of logs than this logging level are filtered.
   * Logging level of web 
   * logging.type – console or file logging
-  * Log file location when logging type is file
+  * Log file's location if logging type is file. If you want specific directory (e.g. //var/log) for log files, you should create the directory before running this system.
 
    logging.level.root=info
    logging.level.org.springframework.web=info
