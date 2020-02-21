@@ -12,7 +12,7 @@ To configure a logging system, modify the following property files:
 
    logging.level.root=info
    logging.level.org.springframework.web=info
-   logging.file.path=/var/log
+   logging.file.path=~
    logging.type=file
 
 == 2. Logging
