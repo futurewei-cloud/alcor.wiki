@@ -1,4 +1,4 @@
-## Mizar-MP Open Source Plan
+## Alcor Open Source Plan
 > **Target date: 01/31/2020**
 
 > **Release: Alcor v0.1** 
@@ -44,11 +44,10 @@
 
 * In-K8s vs On-K8s research
 * Controller services break-down (Phase I)
-  - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
+  - Management services (VPC manager)
   - Cache/Database services
 * Controller onboarded to Istio/Envoy (Phase I)
 * Feature design & development
-  - Deletion of VPC/Subnet/Endpoints
   - Dynamic ip/mac allocation
 * Architecture design
   - Key innovation on host agent (compared to Neutron L2/L3 Agents)
